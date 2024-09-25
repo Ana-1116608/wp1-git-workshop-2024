@@ -18,7 +18,7 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
-
+000000 - Student
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
