@@ -19,11 +19,15 @@ Introductie git:
 
 ## Aanwezigen
 
+
+- 1061735 - Nfamara Diaby
 - 0846165 - Sietze
 - 000000 - Student
 - 1007803 - Eline
 - 1104659 - Roos
 - 1015127 - Exauce
+- 1080516 - Sertzan
+- 1067324 - Nandini
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
