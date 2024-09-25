@@ -19,6 +19,8 @@ Introductie git:
 
 ## Aanwezigen
 yorick-1101625
+1061781 Dunja
+
 
 - 1074862 - Nina
 - 1061735 - Nfamara Diaby
