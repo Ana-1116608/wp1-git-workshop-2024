@@ -33,6 +33,7 @@ yorick-1101625
 - 1067324 - Nandini
 - 1099493 - Jorik
 - 1104080 - Raissa
+1105172 - Richy Ricardo
 - 1009226 - No'railly
 
 ## Commando cheat sheet
