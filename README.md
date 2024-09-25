@@ -19,6 +19,10 @@ Introductie git:
 
 ## Aanwezigen
 
+- 0846165 - Sietze
+- 000000 - Student
+- 1007803 - Eline
+- 1104659 - Roos
 1009226_Norailly
 
 ## Commando cheat sheet
