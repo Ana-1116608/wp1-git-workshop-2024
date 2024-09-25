@@ -23,7 +23,7 @@ Introductie git:
 - 000000 - Student
 - 1007803 - Eline
 - 1104659 - Roos
-- 1015127 -Exauce
+- 1015127 - Exauce
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
