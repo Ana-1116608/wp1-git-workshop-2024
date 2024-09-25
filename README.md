@@ -20,7 +20,7 @@ Introductie git:
 ## Aanwezigen
 
 0846165 - Sietze
-000000 - Student
+1080516 - Sertzan
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
