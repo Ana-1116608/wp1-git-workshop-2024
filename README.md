@@ -34,6 +34,7 @@ yorick-1101625
 - 1099493 - Jorik
 - 1104080 - Raissa
 1105172 - Richy Ricardo
+- 1009226 - No'railly
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
