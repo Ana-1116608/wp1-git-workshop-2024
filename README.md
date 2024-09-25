@@ -28,6 +28,7 @@ Introductie git:
 - 1015127 - Exauce
 - 1080516 - Sertzan
 - 1067324 - Nandini
+- 1099493 - Jorik
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
