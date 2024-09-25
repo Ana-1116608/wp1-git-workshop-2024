@@ -18,6 +18,8 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
+
+0846165 - Sietze
 000000 - Student
 
 ## Commando cheat sheet
