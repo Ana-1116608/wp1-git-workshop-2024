@@ -20,6 +20,7 @@ Introductie git:
 ## Aanwezigen
 yorick-1101625
 
+- 1074862 - Nina
 - 1061735 - Nfamara Diaby
 - 0846165 - Sietze
 - 000000 - Student
