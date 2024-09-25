@@ -18,7 +18,7 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
-
+yorick-1101625
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
