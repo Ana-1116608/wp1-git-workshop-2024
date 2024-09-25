@@ -19,6 +19,7 @@ Introductie git:
 
 ## Aanwezigen
 
+- 1061735 - Nfamara Diaby
 - 0846165 - Sietze
 - 000000 - Student
 - 1007803 - Eline
