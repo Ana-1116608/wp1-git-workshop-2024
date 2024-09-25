@@ -18,7 +18,7 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
-
+yorick-1101625
 
 - 1061735 - Nfamara Diaby
 - 0846165 - Sietze
