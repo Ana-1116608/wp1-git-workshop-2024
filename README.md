@@ -19,6 +19,7 @@ Introductie git:
 
 ## Aanwezigen
 
+1104487-Hugo
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
