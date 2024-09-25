@@ -24,6 +24,7 @@ Introductie git:
 - 1007803 - Eline
 - 1104659 - Roos
 - 1015127 -Exauce
+- 1067324 - Nandini
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
