@@ -18,6 +18,8 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
+1061781 Dunja
+
 
 
 ## Commando cheat sheet
