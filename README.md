@@ -18,23 +18,7 @@ Introductie git:
 - Merge je merge request naar main
 
 ## Aanwezigen
-yorick-1101625
-1061781 Dunja
 
-
-- 1074862 - Nina
-- 1061735 - Nfamara Diaby
-- 0846165 - Sietze
-- 000000 - Student
-- 1007803 - Eline
-- 1104659 - Roos
-- 1015127 - Exauce
-- 1080516 - Sertzan
-- 1067324 - Nandini
-- 1099493 - Jorik
-- 1104080 - Raissa
-1105172 - Richy Ricardo
-- 1009226 - No'railly
 
 ## Commando cheat sheet
 ### Huidige status in git (wat ga ik committen / in welke branch zit ik)
