@@ -17,6 +17,16 @@ Introductie git:
 - Los je merge conflict op
 - Merge je merge request naar main
 
+## instructie merge conflict oplossen
+- Switch naar main
+- pull
+- switch naar je eigen branch
+- merge main naar jouw branch
+- los de merge conflict op
+- commit
+- push
+- merge pull request naar main
+
 ## Aanwezigen
 
 
